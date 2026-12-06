@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PROJECT</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header><h1>Product listing Application</h1></header>
+    <main>
+        <section id="product-section">
+            <h2>Our products</h2>
+            <div id="category-filter">
+                <label for="category-select">Filter by category</label>
+                <select  id="category-select">
+                    <option value="all">All Categories</option>
+                </select>
+            </div>
+            <p id="loading-message">Loading productes...</p>
+            <div id="error-message" ></div>
+            <div id="product-container"></div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+    
+</body>
+</html>
